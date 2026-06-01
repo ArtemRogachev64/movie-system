@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Система управления фильмами</h1>
+
+    <div class="top-bar">
+        <span id="currentRole"></span>
+        <button onclick="logout()">Выйти</button>
+    </div>
+
+    <hr>
+
+    <h2>Добавить фильм</h2>
+
+    <input id="title" placeholder="Название">
+
+    <input id="genre" placeholder="Жанр">
+
+    <input id="year" placeholder="Год">
+
+    <input id="rating" placeholder="Рейтинг">
+
+    <input id="ticketsSold" placeholder="Продано билетов">
+
+    <button onclick="addMovie()">
+        Добавить фильм
+    </button>
+
+    <hr>
+
+    <h2>Список фильмов</h2>
+
+    <button onclick="loadMovies()">
+        Обновить список
+    </button>
+
+    <div id="movies"></div>
+
+    <hr>
+
+    <h2>Простые отчеты</h2>
+
+    <h3>1. Фильмы жанра Sci-Fi</h3>
+    <div id="simpleReport1"></div>
+
+    <h3>2. Фильмы после 2010 года</h3>
+    <div id="simpleReport2"></div>
+
+    <h3>3. Фильмы с рейтингом выше 8</h3>
+    <div id="simpleReport3"></div>
+
+    <hr>
+
+    <h2>Агрегационные отчеты</h2>
+
+    <h3>1. Средний рейтинг по жанрам</h3>
+    <div id="aggReport1"></div>
+
+    <h3>2. Количество фильмов по жанрам</h3>
+    <div id="aggReport2"></div>
+
+    <h3>3. Проданные билеты по жанрам</h3>
+    <div id="aggReport3"></div>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
